@@ -1,1 +1,1 @@
-Welcome to the tutorials wiki!
+Welcome to the tutorials repository! Click on a page to right to view tutorials.
