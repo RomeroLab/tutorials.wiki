@@ -1,7 +1,7 @@
 # Accessing the server for the first time
 
-1. If you have an Ethernet connection in the Biochemistry building, connect with the instructions below and skip step 2.
-2. To connect over WiFi or when off-campus, Phil needs to tell IT to add you to the biochem list.
+1. If you have an Ethernet connection in the Biochemistry buildings, connect with the instructions below and skip step 2.
+2. To connect over WiFi or when off-campus, Phil needs to tell IT to add you to the biochem list. This is also required to access the Biochem file server.
 3. Inform Sameer that you are a new user on the server, since he needs set up your account.
 
 
