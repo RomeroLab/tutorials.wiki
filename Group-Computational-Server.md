@@ -1,7 +1,7 @@
 # Accessing the server for the first time
 
-1. Ask Phil to tell IT to add you to the computational server user list.
-2. After IT adds you to the list, you can access the server with the instructions below.
+1. If you have an Ethernet connection in the Biochemistry building, connect with the instructions below and skip step 2.
+2. To connect over WiFi or when off-campus, Phil needs to tell IT to add you to the biochem list.
 3. Inform Sameer that you are a new user on the server, since he needs set up your account.
 
 
