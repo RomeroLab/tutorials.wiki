@@ -41,7 +41,7 @@ Remove only the files that have been deleted more than *\<days\>* ago:
 ```
 
 ### Caveats
-When deleting files from `/mnt/scratch`, `rmtrash` will move the files over to your Trash directory. If these files are large, then this process is slow and it results in large files from `/mnt/scratch` being stored in your home directory. In this case, it is better to use `/bin/rm` and be extra careful. 
+`rmtrash` cannot delete files or directories on the Department fileserver that has been mounted on the computational server. To remove these files use `/bin/rm` instead to delete them carefully and permanently. 
 
 ### Reverting back to the default behavior
 If you like living on the edge and do not want to use `rmtrash`, then in your `~/.bashrc` file add the line
