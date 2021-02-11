@@ -1,7 +1,7 @@
 # Accessing the server for the first time
 
 1. If you have an Ethernet connection in the Biochemistry buildings, connect with the instructions below and skip step 2.
-2. To connect over WiFi or when off-campus, Phil needs to tell IT to add you to the biochem list. This is also required to access the Biochem file server.
+2. To connect over WiFi or when off-campus you need to get access to the Biochem VPN. This is also required to access the Biochem file server.
 3. Inform Sameer that you are a new user on the server, since he needs set up your account.
 
 
@@ -22,7 +22,7 @@ _Note_: You must be in a UW Biochemistry building connected via ethernet or Edur
 # General Guidelines
 1. Python 3 via Miniconda is the default Python distribution. New users should run "conda init", exit the server, and re-enter the server. Run "conda activate py2" to use Python 2.
 2. Keep your home directory smaller than 15 GB. Run "du -sh" in your home directory to see how much space you are taking up.
-3. The file server can be accessed on the lab server at "/mnt/Groups/". Backup all data there (especially data on scratch).
+3. The file server can be accessed on the lab server at "/mnt/rdrive/". Backup all data there (especially data on scratch).
 4. Use the "nice" command with programs that may take up large amounts of server resources.
 5. Most python packages can be installed via "conda install _package-name_".
 6. Use the scratch directory for large datasets. It can be accessed at "/mnt/scratch". _DATA ON SCRATCH IS LIABLE TO BE DELETED WITHOUT WARNING IF SPACE ISSUES ARISE. BACK UP ALL DATA._ [More information](https://github.com/RomeroLab/tutorials/wiki/Scratch-Directory).
