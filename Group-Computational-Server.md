@@ -20,7 +20,7 @@ _Note_: You must be in a UW Biochemistry building connected via ethernet or Edur
 
 
 # General Guidelines
-1. Python 3 via Miniconda is the default Python distribution. New users should run "conda init", exit the server, and re-enter the server. Run "conda activate py2" to use Python 2.
+1. Python 3 via Miniconda is the default Python distribution. New users should run "conda init", exit the server, and re-enter the server. 
 2. Keep your home directory smaller than 15 GB. Run "du -sh" in your home directory to see how much space you are taking up.
 3. The file server can be accessed on the lab server at "/mnt/rdrive/". Backup all data there (especially data on scratch).
 4. Use the "nice" command with programs that may take up large amounts of server resources.
