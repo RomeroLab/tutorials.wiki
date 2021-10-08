@@ -10,6 +10,7 @@ You can also use `del` instead of `rmtrash` if you want to type fewer characters
 
 ```shell
 > rmtrash filename  # will delete your file by moving it to the Trash
+> rmtrash -r directoryname # will delete the directory recursively
 > trash-list  # will list out everything in the Trash directory
 > trash-rm \*  # will clear out the Trash directory (Note: you need the backslash)
 > /bin/rm filename  # use the old rm command
@@ -28,6 +29,8 @@ As a safety precaution use rmtrash, or del, or the full path i.e. /bin/rm somefi
 > trash-rm somefile  # Clear somefile from the trash
 > trash-list  # See if this file was cleared from the trash
 ```
+
+
 
 ### Maintenance
 
