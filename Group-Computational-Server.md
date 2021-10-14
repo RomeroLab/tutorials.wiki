@@ -31,6 +31,7 @@
 # Common commands
 * `pwd`: prints the current working directory
 * `ls`: lists the files in the current working directory
+* `mkdir dir`: make a new directory called _dir_
 * `cd dir`: changes currents directory to _dir_
 * `python script.py`: runs a python file named script.py in python
 * `du -sh ~`: finds current home directory usage
