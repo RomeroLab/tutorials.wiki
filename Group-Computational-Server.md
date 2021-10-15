@@ -16,7 +16,9 @@
 
 ## Windows users:
 1. Download PuTTy or enable the windows native ssh client.
-2. Follow the instructions for the chosen ssh program, using `username@wisc.edu` as the username and `128.104.116.149` as the server address. A combined username and server address would be `username@wisc.edu@128.104.116.149`
+2. Follow the instructions for the chosen ssh program, using `username@wisc.edu` as the username and `128.104.116.149` as the server address. A combined username and server address would be `username@wisc.edu@128.104.116.149`. For PuTTy you have to type the combined username and server address in the red box as shown below 
+
+<img src="https://github.com/RomeroLab/tutorials/blob/master/images/putty.png" alt="PuTTy image" width="200">
 
 # General Guidelines
 1. Python 3 via Miniconda is the default Python distribution. New users should run `conda init`, exit the server, and re-enter the server. 
