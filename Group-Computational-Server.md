@@ -11,12 +11,12 @@
 
 ## Mac users:
 1. Open the terminal.
-2. Type `ssh username@wisc.edu@128.104.116.149` where _username_ is your UW Madison NetID.
+2. Type `ssh username@wisc.edu@128.104.116.146` where _username_ is your UW Madison NetID.
 3. Enter your password at the prompt.
 
 ## Windows users:
 1. Download PuTTy or enable the windows native ssh client.
-2. Follow the instructions for the chosen ssh program, using `username@wisc.edu` as the username and `128.104.116.149` as the server address. A combined username and server address would be `username@wisc.edu@128.104.116.149`. For PuTTy you have to type the combined username and server address in the red box as shown below 
+2. Follow the instructions for the chosen ssh program, using `username@wisc.edu` as the username and `128.104.116.146` as the server address. A combined username and server address would be `username@wisc.edu@128.104.116.146`. For PuTTy you have to type the combined username and server address in the red box as shown below 
 
 <img src="https://github.com/RomeroLab/tutorials/blob/master/images/putty.png" alt="PuTTy image" width="200">
 
@@ -44,9 +44,9 @@
 ## Mac users:
 1. Open the terminal.
 2. cd to the directory with your file.
-3. Type `scp filename username_@wisc.edu@128.104.116.149:` (Don't forget the colon at the end of the command)
+3. Type `scp filename username_@wisc.edu@128.104.116.146:` (Don't forget the colon at the end of the command)
 4. filename will appear in your home directory on the server.
 
 ## Windows users:
 1. Download WinSCP.
-2. Follow WinSCP instructions, using `username@wisc.edu@128.104.116.149` as the username and `128.104.116.149` as the server address.
+2. Follow WinSCP instructions, using `username@wisc.edu@128.104.116.146` as the username and `128.104.116.146` as the server address.
