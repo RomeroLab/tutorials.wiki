@@ -1,13 +1,13 @@
 # Accessing the server for the first time
 
 1. If you have an Ethernet connection in the Biochemistry buildings, connect with the instructions below and skip step 2.
-2. To connect over WiFi or when off-campus you need to get access to the Biochem VPN. This is also required to access the Biochem file server.
+2. To connect over WiFi or when off-campus you need to get access to the Biochem VPN (and not the Wisc VPN). The Biochem VPN  is also required to access the Biochem file server. See the [Biochem IT help page](https://uwprod.sharepoint.com/sites/biochem/IT/SitePages/Remote-Access-VPN.aspx) if you need help figuring out how to configure and connect the the Biochem VPN.
 3. Inform Sameer that you are a new user on the server, since he needs set up your account.
 
 
 # Accessing the server
 
-**Note**: You must be in a UW Biochemistry building connected via ethernet or `eduroam` wifi to access the group server. Use a VPN when off-campus to access.
+**Note**: You must be in a UW Biochemistry building connected via ethernet or `eduroam` wifi to access the group server. Use the BioChem VPN when off-campus to access.
 
 ## Mac users:
 1. Open the terminal.
