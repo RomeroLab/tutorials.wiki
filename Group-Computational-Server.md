@@ -15,7 +15,13 @@
 1. Type `ssh username@wisc.edu@128.104.116.149` where _username_ is your UW Madison NetID.
 1. Enter your password at the prompt.
 
-## Windows users:
+## Windows using Secure CRT:
+*Note - This is the UW-Madison recommended software to connect to the terminal.
+1. Download and install SecureCRT (under Utilities -> Vandyke) from the UW-madison software library (https://software.wisc.edu/cgi-bin/ssl/csl.cgi).
+2. Under the `File` tab, click Quick connect (Or Alt+Q). In the open wizard (shown below), Enter Hostname `128.104.116.149` or `romero-1.biochem.wisc.edu` for the CPU server and `128.104.116.148` or `romero-2.biochem.wisc.edu`for the GPU server. Enter `username@wisc.edu` under username and click connect.
+3. You are now connected and can access this server from your sessions anytime opening up SecureCRT in the future.   
+
+## Windows using PuTTY:
 1. Download PuTTy or enable the windows native ssh client.
 2. Follow the instructions for the chosen ssh program, using `username@wisc.edu` as the username and `128.104.116.149` as the server address. A combined username and server address would be `username@wisc.edu@128.104.116.149`. For PuTTy you have to type the combined username and server address in the red box as shown below 
 
