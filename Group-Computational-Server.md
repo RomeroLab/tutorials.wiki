@@ -21,6 +21,8 @@
 2. Under the `File` tab, click Quick connect (Or Alt+Q). In the open wizard (shown below), Enter Hostname `128.104.116.149` or `romero-1.biochem.wisc.edu` for the CPU server and `128.104.116.148` or `romero-2.biochem.wisc.edu`for the GPU server. Enter `username@wisc.edu` under username and click connect.
 3. You are now connected and can access this server from your sessions anytime opening up SecureCRT in the future.   
 
+<img src="https://github.com/RomeroLab/tutorials/blob/master/images/SecureCRT.jpg" alt="PuTTy image" width="400">
+
 ## Windows using PuTTY:
 1. Download PuTTy or enable the windows native ssh client.
 2. Follow the instructions for the chosen ssh program, using `username@wisc.edu` as the username and `128.104.116.149` as the server address. A combined username and server address would be `username@wisc.edu@128.104.116.149`. For PuTTy you have to type the combined username and server address in the red box as shown below 
