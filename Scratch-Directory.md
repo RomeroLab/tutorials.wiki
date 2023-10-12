@@ -21,3 +21,19 @@ Say you have a big folder or filename called `my_large_data` somewhere in your h
    ```shell
    ln -s /mnt/scratch/my_name/my_large_data
    ```
+
+### Saving space on the home directory (Advanced users)
+If you are a power user you will end up filling up your home directory with hidden directories which take up a ton of space. Notable culprits are `~/.conda` (if you created a custom conda environment) and `~/.cache`. You can move these directories to the scratch directory and then sym-link them back to the home directory. 
+
+```shell
+# change to home directory
+cd ~  
+
+# replace my_name below with your scratch directory name (your uncapitalized first name)
+mv .conda /mnt/scratch/my_name/
+ln -s /mnt/scratch/my_name/.conda
+mv .cache /mnt/scratch/my_name/
+ln -s /mnt/scratch/my_name/.cache
+```
+
+This way if your scratch directory gets removed you lose non-essential files only. Save your conda create instructions (in your github perhaps?) so that you can create a new custom conda environment if this ever happens. 
