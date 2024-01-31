@@ -11,6 +11,9 @@ du -sh ~
 This command below tells you which directories in the home directory are taking up space
 ```shell
 du -sh *
+
+# if we want the directories sorted we can pipe the du output to the sort command
+du -sh * | sort -h
 ```
 
 ### Hidden directories
@@ -24,7 +27,6 @@ If your `Trash` directory is taking up space find out what is in it using the co
 ```shell
 # list all files in the trash directory
 trash-list
-
 
 # delete trashed files older than seven days
 trash-empty 7
